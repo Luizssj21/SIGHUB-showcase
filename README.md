@@ -1,6 +1,6 @@
-# SIGHUB · Gestão administrativa de um hub de educação digital
+# SIGHUB · Gestão administrativa de projetos acadêmicos
 
-> Sistema que desenvolvo para o Hub de Educação Digital da Unimontes, onde atuo como bolsista · **em desenvolvimento**
+> Plataforma web para equipes de projetos acadêmicos com bolsistas · **em desenvolvimento**
 >
 > Este repositório é a vitrine pública do projeto. O código-fonte fica em um repositório privado e posso apresentá-lo em uma avaliação técnica.
 
@@ -14,7 +14,7 @@
 
 ## Sobre
 
-O SIGHUB reúne em uma plataforma só a gestão de pessoas, frequência, eventos, inventário, arquivos e reuniões de um hub universitário com bolsistas. Ele substitui fluxos espalhados entre Power BI, Power Apps e Google Drive, e se integra ao Notion e a automações com n8n e WhatsApp. Também gera os indicadores e relatórios usados na prestação de contas do projeto.
+O SIGHUB reúne em uma plataforma só a gestão de pessoas, frequência, eventos, inventário, arquivos e reuniões de um projeto acadêmico com equipe de bolsistas. Ele substitui fluxos espalhados entre Power BI, Power Apps e Google Drive, e se integra ao Notion e a automações com n8n e WhatsApp. Também gera os indicadores e relatórios usados na prestação de contas do projeto.
 
 ## Módulos
 
@@ -24,7 +24,7 @@ O SIGHUB reúne em uma plataforma só a gestão de pessoas, frequência, eventos
 - **Inventário e empréstimos:** patrimônio com etiquetas em QR Code, empréstimos, reservas e insumos.
 - **Repositório de arquivos:** pastas por projeto e equipe, permissões, cotas de espaço e histórico de versões.
 - **Reuniões:** pautas, atas, decisões e encaminhamentos.
-- **Painel de indicadores:** visão consolidada do hub com exportação em PDF e planilha.
+- **Painel de indicadores:** visão consolidada do projeto com exportação em PDF e planilha.
 - **Integrações:** API para o n8n e o WhatsApp, leitura de projetos do Notion, webhooks com idempotência e limite de requisições.
 
 ## Acesso e segurança
